@@ -1,0 +1,28 @@
+{
+  "comun": {
+    "guardar": "Save",
+    "cancelar": "Cancel",
+    "buscar": "Search",
+    "nuevo": "New",
+    "editar": "Edit",
+    "eliminar": "Delete",
+    "filtros": "Filters",
+    "cargando": "Loading…",
+    "sinRegistros": "No records"
+  },
+  "menu": {
+    "dashboard": "Dashboard",
+    "proveedores": "Suppliers",
+    "inventarios": "Inventory",
+    "logistica": "Logistics",
+    "transporte": "Transport",
+    "reportes": "Reports",
+    "configuracion": "Settings"
+  },
+  "login": {
+    "titulo": "SCM System",
+    "email": "Email",
+    "password": "Password",
+    "entrar": "Sign in"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "comun": {
+    "guardar": "Salvar",
+    "cancelar": "Cancelar",
+    "buscar": "Buscar",
+    "nuevo": "Novo",
+    "editar": "Editar",
+    "eliminar": "Excluir",
+    "filtros": "Filtros",
+    "cargando": "Carregando…",
+    "sinRegistros": "Sem registros"
+  },
+  "menu": {
+    "dashboard": "Painel",
+    "proveedores": "Fornecedores",
+    "inventarios": "Estoque",
+    "logistica": "Logística",
+    "transporte": "Transporte",
+    "reportes": "Relatórios",
+    "configuracion": "Configurações"
+  },
+  "login": {
+    "titulo": "Sistema SCM",
+    "email": "Email",
+    "password": "Senha",
+    "entrar": "Entrar"
+  }
+}
